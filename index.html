@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="Portfolio de Tiene Saki Abdallah, étudiant en Licence 3 Informatique à l’université Nangui Abrogoua, à Abidjan.">
+  <title>Tiene Saki Abdallah — Portfolio informatique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="top" id="top">
+    <div class="wrap header-wrap">
+      <a class="logo" href="#accueil" aria-label="Tiene Saki Abdallah, accueil">
+        <span class="logo-mark" aria-hidden="true">T</span>
+        <span>Tiene Saki <b>Abdallah</b></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#apropos">Profil</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#travaux">Projets</a></li>
+          <li><a href="#experience">Expérience</a></li>
+          <li><a class="nav-contact" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <h1>Tiene Saki<br><span>Abdallah</span></h1>
+          <p class="hero-tagline">Je relie les mathématiques aux applications concrètes.</p>
+          <p class="lead">Étudiant en informatique à l’université Nangui Abrogoua. Je développe mes bases en algorithmique, réseaux, bases de données et développement web.</p>
+          <div class="btns">
+            <a class="btn main" href="#travaux">Explorer mes projets</a>
+            <a class="btn alt" href="#contact">Écrire un message</a>
+          </div>
+          <div class="hero-meta" aria-label="Informations">
+            <span>Étudiant en Licence 3 Informatique</span>
+            <span>Université Nangui Abrogoua, Abidjan</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="graph-shell">
+            <svg class="graph" viewBox="0 0 420 360" role="img" aria-label="Graphe reliant ma Licence 3 Informatique à mes domaines d’étude : graphes, réseaux, programmation orientée objet, bases de données, signal, assembleur 68000 et web.">
+              <g class="edges">
+                <line x1="210" y1="180" x2="210" y2="50"/><line x1="210" y1="180" x2="312" y2="99"/>
+                <line x1="210" y1="180" x2="337" y2="209"/><line x1="210" y1="180" x2="266" y2="297"/>
+                <line x1="210" y1="180" x2="154" y2="297"/><line x1="210" y1="180" x2="83" y2="209"/>
+                <line x1="210" y1="180" x2="108" y2="99"/><line x1="210" y1="50" x2="312" y2="99"/>
+                <line x1="312" y1="99" x2="337" y2="209"/><line x1="337" y1="209" x2="266" y2="297"/>
+                <line x1="266" y1="297" x2="154" y2="297"/><line x1="83" y1="209" x2="108" y2="99"/>
+                <line x1="108" y1="99" x2="210" y2="50"/>
+              </g>
+              <circle class="graph-core" cx="210" cy="180" r="36"/>
+              <text class="core-text" x="210" y="176">L3</text><text class="core-text core-sub" x="210" y="194">INFO</text>
+              <g class="node"><rect x="164" y="35" width="92" height="30" rx="7"/><text x="210" y="54">Graphes</text></g>
+              <g class="node"><rect x="266" y="84" width="92" height="30" rx="7"/><text x="312" y="103">Réseaux</text></g>
+              <g class="node"><rect x="291" y="194" width="92" height="30" rx="7"/><text x="337" y="213">POO</text></g>
+              <g class="node"><rect x="220" y="282" width="92" height="30" rx="7"/><text x="266" y="301">Données</text></g>
+              <g class="node"><rect x="108" y="282" width="92" height="30" rx="7"/><text x="154" y="301">Signal</text></g>
+              <g class="node"><rect x="37" y="194" width="92" height="30" rx="7"/><text x="83" y="213">Assembleur</text></g>
+              <g class="node"><rect x="62" y="84" width="92" height="30" rx="7"/><text x="108" y="103">Web</text></g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="apropos">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          
+          <h2>Un socle scientifique,<br><span>un esprit qui construit.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy" data-reveal>
+            <p class="intro-copy">Je suis étudiant en Licence 3 Informatique à l’université Nangui Abrogoua. J’ai commencé par un tronc commun Mathématiques-Informatique en L1, puis choisi l’option informatique en L2.</p>
+            <p>Mes études m’ont donné une base solide en mathématiques (analyse, algèbre linéaire, probabilités) et en programmation structurée en C. Aujourd’hui, j’élargis ce socle avec la théorie des graphes, les réseaux, la programmation orientée objet, les bases de données et le web.</p>
+            <p>Ce portfolio rassemble mon parcours, mes compétences et les travaux que je réalise pendant mes études.</p>
+          </div>
+          <dl class="facts" data-reveal data-reveal-delay="120">
+            <div><dt>Formation actuelle</dt><dd>Licence 3 Informatique</dd></div>
+            <div><dt>Université</dt><dd>Nangui Abrogoua, Abidjan</dd></div>
+            <div><dt>Baccalauréat</dt><dd>Série D, 2020</dd></div>
+            <div><dt>Langue du portfolio</dt><dd>Français</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="parcours">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          
+          <h2>Les étapes <span>du chemin.</span></h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item current" data-reveal>
+            <span class="timeline-date">Actuellement</span>
+            <div class="timeline-card"><h3>Licence 3 Informatique</h3><p class="muted">Université Nangui Abrogoua</p>
+              <details><summary>Afficher les matières abordées</summary><p>Théorie des graphes, réseaux informatiques, programmation orientée objet, bases de données, traitement du signal, assembleur Motorola 68000 et développement web.</p></details>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal>
+            <span class="timeline-date">2024 – 2025</span>
+            <div class="timeline-card"><h3>Licence 2 Mathématiques-Informatique</h3><p class="muted">Parcours en informatique</p>
+              <details><summary>Contenu de l’année</summary><p>Approfondissement des matières de L1 et spécialisation progressive. En mathématiques : analyse avancée, algèbre linéaire approfondie, probabilités et statistiques. En informatique : programmation structurée, introduction aux bases de données relationnelles et aux systèmes d’exploitation.</p></details>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal>
+            <span class="timeline-date">2023 – 2024</span>
+            <div class="timeline-card"><h3>Licence 1 Mathématiques-Informatique</h3><p class="muted">Université Nangui Abrogoua</p>
+              <details><summary>Contenu de l’année</summary><p>Tronc commun scientifique. En mathématiques : analyse 1, algèbre 1 et logique mathématique. En informatique : introduction à l’algorithmique et à la programmation en langage C, architecture des ordinateurs.</p></details>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal>
+            <span class="timeline-date">2020</span>
+            <div class="timeline-card"><h3>Baccalauréat série D</h3><p class="muted">Collège Aimé Césaire de Yopougon</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="competences">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          
+          <h2>Des outils pour <span>penser et créer.</span></h2>
+          <p class="section-desc">Les notions en orange sont celles que j’approfondis actuellement.</p>
+        </div>
+        <div class="skills">
+          <article class="skill-card" data-reveal><h3>Programmation</h3><ul class="skill-list"><li>Algorithmique</li><li>Langage C</li><li>Python</li><li>Programmation structurée</li><li class="learn">HTML</li><li class="learn">CSS</li><li class="learn">POO</li><li class="learn">Assembleur 68000</li></ul></article>
+          <article class="skill-card" data-reveal><h3>Mathématiques</h3><ul class="skill-list"><li>Analyse</li><li>Algèbre linéaire</li><li>Logique mathématique</li><li>Probabilités et statistiques</li></ul></article>
+          <article class="skill-card" data-reveal><h3>Données et graphes</h3><ul class="skill-list"><li>Bases relationnelles</li><li class="learn">Modèle conceptuel · Merise</li><li class="learn">Normalisation · BCNF</li><li class="learn">Théorie des graphes</li></ul></article>
+          <article class="skill-card" data-reveal><h3>Systèmes et réseaux</h3><ul class="skill-list"><li>Systèmes d’exploitation</li><li>Architecture des ordinateurs</li><li class="learn">Cisco Packet Tracer</li></ul></article>
+          <article class="skill-card" data-reveal><h3>Signal et outils</h3><ul class="skill-list"><li>VS Code</li><li>GitHub</li><li>Terminal</li><li class="learn">MATLAB · Signal Analyzer</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="travaux">
+      <div class="wrap">
+        <div class="section-head project-head" data-reveal>
+          <div><h2>Projets <span>universitaires.</span></h2></div>
+          <p class="section-desc">Des projets pour appliquer les notions étudiées en cours.</p>
+        </div>
+        <div class="works">
+          <article class="work-card" data-reveal>
+            <div class="work-top"><span class="work-symbol" aria-hidden="true">{ }</span></div>
+            <h3>POO en Python</h3>
+            <p>Apprendre à organiser un programme avec des classes et des objets. J’ai pratiqué l’encapsulation, l’héritage et le polymorphisme sur de petits exercices.</p>
+            <div class="work-bottom"><span class="tech">Python · POO</span><a href="https://github.com/tieneabdallahsaki-blip/POO-Python">Voir le code</a></div>
+          </article>
+          <article class="work-card" data-reveal>
+            <div class="work-top"><span class="work-symbol" aria-hidden="true">MCD</span></div>
+            <h3>Base de données avec Merise</h3>
+            <p>Organiser les informations sur les malades et les maladies sans répétitions inutiles. J’ai créé le schéma avec Merise et vérifié une règle qui limite les incohérences (BCNF).</p>
+            <div class="work-bottom"><span class="tech">Merise · BCNF</span><details class="work-detail"><summary>Voir le détail</summary><p>Représentation des entités et relations, puis analyse des dépendances fonctionnelles afin de vérifier la normalisation du modèle.</p></details></div>
+          </article>
+          <article class="work-card" data-reveal>
+            <div class="work-top"><span class="work-symbol" aria-hidden="true">∿</span></div>
+            <h3>Filtrage de signaux sismiques</h3>
+            <p>Isoler certaines fréquences d’un signal sismique à l’aide de filtres passe-bas et passe-bande, avec des données du séisme de Sumatra et du mont Wrangell.</p>
+            <div class="work-bottom"><span class="tech">MATLAB · Signal Analyzer</span><a href="https://github.com/tieneabdallahsaki-blip/signal-sismique-matlab">Voir le projet</a></div>
+          </article>
+          <article class="work-card" data-reveal>
+            <div class="work-top"><span class="work-symbol" aria-hidden="true">LAN</span></div>
+            <h3>Réseaux avec Cisco Packet Tracer</h3>
+            <p>Connecter et configurer les appareils d’un petit réseau virtuel avec Cisco Packet Tracer.</p>
+            <div class="work-bottom"><span class="tech">Cisco Packet Tracer</span><a href="https://github.com/tieneabdallahsaki-blip/reseau-packet-tracer">Voir le projet</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap experience-layout">
+        <div class="section-head" data-reveal><h2>Prendre des<br><span>responsabilités.</span></h2><p class="section-desc">Des missions de terrain qui m’ont appris la rigueur et l’organisation.</p></div>
+        <ol class="experience-list">
+          <li data-reveal><span class="experience-date">2025</span><div><h3>Président de bureau de vote</h3><p class="muted">Élection présidentielle</p><p>Supervision du scrutin et du dépouillement, puis établissement du procès-verbal.</p></div></li>
+          <li data-reveal><span class="experience-date">Oct. – nov. 2024</span><div><h3>Agent du kit biométrique de recensement</h3><p class="muted">Commission Électorale Indépendante (CEI)</p></div></li>
+          <li data-reveal><span class="experience-date">Nov. – déc. 2022</span><div><h3>Agent formulaire</h3><p class="muted">Commission Électorale Indépendante (CEI)</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section cv-section" id="cv">
+      <div class="wrap cv-card" data-reveal>
+        <div><h2>Mon parcours,<br><span>en une page.</span></h2><p class="muted">Formation, compétences et expériences réunies dans mon CV.</p></div>
+        <a class="btn main" href="cv-tiene-saki-abdallah.pdf" target="_blank" rel="noopener">Consulter mon CV</a>
+        <span class="cv-stamp" aria-hidden="true">PDF<br>2026</span>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-inner" data-reveal>
+        <p class="contact-overline">Une idée, un stage, un projet ?</p>
+        <h2>Parlons de la<br><span>prochaine étape.</span></h2>
+        <a class="contact-mail" href="mailto:tieneabdallahsaki@gmail.com">tieneabdallahsaki@gmail.com</a>
+        <a class="contact-github" href="https://github.com/tieneabdallahsaki-blip">Voir mes projets sur GitHub</a>
+        <p class="contact-note">Je réponds volontiers à vos messages.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="logo footer-logo" href="#accueil"><span class="logo-mark" aria-hidden="true">T</span><span>Tiene Saki <b>Abdallah</b></span></a><span>© 2026 · Université Nangui Abrogoua</span><a class="back-top" href="#top">Retour en haut</a></div></footer>
+
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('.site-nav');
+
+    function closeMenu() {
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Ouvrir le menu');
+      navigation.classList.remove('is-open');
+    }
+
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Ouvrir le menu' : 'Fermer le menu');
+      navigation.classList.toggle('is-open', !isOpen);
+    });
+
+    navigation.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeMenu();
+    });
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealItems = document.querySelectorAll('[data-reveal]');
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+      document.documentElement.classList.add('motion-ready');
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -24px 0px' });
+      revealItems.forEach((item) => revealObserver.observe(item));
+    }
+
+  </script>
+</body>
+</html>
